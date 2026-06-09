@@ -1,0 +1,6 @@
+{
+  "name": "Trailer Story Generator",
+  "description": "Professional story generator for used trailers with AI scenarios, persian captions, and customizable graphic templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
